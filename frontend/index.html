@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>DevOps Task Manager</h1>
+        <p class="subtitle">FastAPI + PostgreSQL + Docker + Nginx</p>
+
+        <div class="stats">
+            <div class="stat">
+                <h3>Total Tasks</h3>
+                <span id="total">0</span>
+            </div>
+
+            <div class="stat">
+                <h3>Completed</h3>
+                <span id="completed">0</span>
+            </div>
+
+            <div class="stat">
+                <h3>Pending</h3>
+                <span id="pending">0</span>
+            </div>
+        </div>
+
+        <form id="task-form">
+            <h2>Create Task</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Enter task title"
+                maxlength="200"
+                required
+            >
+
+            <textarea
+                id="description"
+                placeholder="Enter description"
+                maxlength="500"
+            ></textarea>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <p id="status" role="status"></p>
+
+        <h2>My Tasks</h2>
+
+        <select id="filter">
+            <option value="all">All Tasks</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+
+        <div id="task-list"></div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

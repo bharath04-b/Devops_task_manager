@@ -1,0 +1,118 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #60a5fa;
+}
+
+.subtitle {
+    color: #94a3b8;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat span {
+    font-size: 30px;
+    color: #60a5fa;
+}
+
+form {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #334155;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 6px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.task {
+    background: #1e293b;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #f59e0b;
+}
+
+.task.done {
+    border-left-color: #22c55e;
+}
+
+.task.done h3 {
+    text-decoration: line-through;
+}
+
+.task p {
+    color: #94a3b8;
+    overflow-wrap: anywhere;
+}
+
+.task h3 {
+    overflow-wrap: anywhere;
+}
+
+.delete {
+    background: #dc2626;
+    margin-left: 10px;
+}
+
+.complete {
+    background: #16a34a;
+}
+
+#status {
+    color: #fbbf24;
+}
+
+@media (max-width: 500px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
